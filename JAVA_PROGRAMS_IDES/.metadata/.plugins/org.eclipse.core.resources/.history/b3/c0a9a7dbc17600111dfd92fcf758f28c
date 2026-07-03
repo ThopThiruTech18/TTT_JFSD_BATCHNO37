@@ -1,0 +1,12 @@
+package in.ttt.loops.assessment;
+
+public class Example03 {
+//	3. Print all even numbers between 1 and 100.->>
+	
+	public static void main(String[] args) {
+		
+      
+		
+	}
+
+}

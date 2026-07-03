@@ -1,0 +1,1352 @@
+Name 		: Mr.Thirumalesh(Thiru)Sir
+Experiance  : 8+(6+Teaching)
+Role        : Tech Lead(Product based comp)
+Tech Stack  : Backend Tech
+	          FrontEnd Tech
+			  DBS
+			  AWS,AZURE,GCP
+			  DS
+			  
+			  Backend Tech
+			  ------------
+				Core Java,
+				java8,
+				J2EE(JDBC,JSP,SERVLETS)
+				,Spring)
+				SpringBoot,
+				Microservices
+				
+	          FrontEnd Tech
+			  ------------
+			  HTML
+			  CSS
+			  BOOTSTRAP
+			  JS
+			  REACT
+			  ANGULAR
+				
+			  DBS :
+			  --- 
+			  MYSQL,ORACLE,MONGO,PGSQL
+			  
+			  
+			  AWS,		AZURE,GCP:
+			  --------------
+			  10 -> 10 lap 30 --> 30K X 10 =30000x10 =3lack
+			  EC2 
+			  S3 BUCKET : BINARY[TEXT,PDF,DOCS,EXCEL,PHOTOS,Audio,video.....
+			  RDS --> MYSQL,ORACLE,PGSQL,SQLSERVER
+			  
+			  Fresher + Experiance
+			  DSA
+			  
+			  AI TECH
+			  -------
+			  GITHUB COPILOT
+			      INTELLIJ
+				  VS CODE
+				  
+				  ECLIPSE
+				  STS
+				  
+				  INTELLIJ 
+				  VSCODE
+----------------------------------------------
+AI JAVA FULL STACK PROGRAM
+----------------------------------------------
+Module-1(Backend Technologies):
+---------
+				Core Java,
+				java8,
+				J2EE(JDBC,JSP,SERVLETS)
+				,Spring,
+				SpringBoot
+Module-2 (FrontEnd Technologies):
+-----------
+			  HTML
+			  CSS
+			  JS
+			  BOOTSTRAP
+			  REACT
+			  ANGULAR
+			  
+Module-3:
+---------
+Realtime Project(3min + 1major) + Realtime Tools(20)
+
+GITHUB : Source code repository server.
+
+JIRA[Team lead,Manager,Scrum Master,TechLead..]
+	 [TTT101  TO-DO --> INPROGRESS  --> DONE]
+	 WORK ASSIGNEE S/W,
+	 Buck Tracking s/w
+	 
+POSTMAN/BRUNO : 
+			Rest apis testing tool
+			apis,services,microservices,rest apis,rest endpoint
+DOCKER : Containerization s/w
+
+K8S : Archastraction s/w
+
+KAFKA : Message broker(It will process the realtime data)
+
+REDIS : physical(mysql,oracle..)crud + inmomory
+
+JMETER : Performance Testing tool
+JUNIT  : Unit testing framework
+
+         DEV(JUNIT)
+LOGGING: It will store the application execution details
+		or we can store the applcation execution details
+
+LOGFILES:
+---------
+
+1st time --> db --> get --> cache(country,pincode,statedata,,)
+
+Module-4:
+---------
+		  AI TECHNOLOGIES
+		  
+		  SPRING AI
+		  -----------
+		  CHATGPT
+		  DEEPSEEK
+		  PERFLEXTITY
+		  CLOUDE....
+		  HOW TO INTEGRATE THE AI TOOLS IN PROJECT
+		  
+Module-5:
+---------
+LINUX + AWS + RESUME PREP + PROFILE CREATION....
+		
+
+Language:
+---------
+Language is a mediam for the communication
+Its having set of syntaxes(Rules)
+
+Types of languages:
+------------------
+1)Human Language 
+2)Programming Language
+
+1)Human Language :
+----------------
+If one person wants to communicate with another person
+than we can use the human languages.
+
+Ex: Telugu,Hindi,English...
+
+2)Programming Language 
+-----------------------
+If one person wants to communicate with computer or machine
+than we can use the Programming language.
+
+Ex: C,C++,Java,Python..etc.
+
+Why we are communicating with the machine 
+----------------------------------------
+To develop difference kinds of the applications 
+like 
+01)Standalone application
+
+02)Web Applications
+
+03)Distributed Applications
+
+04)Mobile applications
+
+By using java what types of apps we can develop:
+-----------------------------------------------	
+
+01)Standalone application
+
+02)Web Applications
+
+03)Distributed Applications
+
+04)Mobile applications
+
+01)Standalone application
+----------------------------------
+a application which is running in one machine
+if we want utilize SA first we need to download and install
+
+
+Ex: Notepad,Calculator,IDE'S....etc
+
+02)Web Applications:
+--------------------
+->A Application which is running in the web, Its called as a web application.
+
+->If we wants to access web application internet is mondatory
+
+-> A Application which can access multiple customers at a time, that type of applicaiton is called a web application.
+
+
+
+03)Distributed Applications
+------------------------
+Passport -->  Adhar Card
+PhonePay -->  SBI,HDFC
+IRCTC    -->  MMT
+
+04)Mobile applications
+-----------------------
+A application which is running in the mobile
+
+fb,watsup,insta.....
+
+Java:
+-----
+Java is a programming language.
+
+Java is developed by sun-microsystem.
+
+Now java is under the license of oracle company.
+
+List of Long term supported versions[8,11,17,21,25]
+
+Java came into the market in the year of 1996.
+
+James Gosling was the team lead at the time of java language development.
+
+Features of the java:
+---------------------
+Simple:
+------
+Pointers,
+Exception Handling(try,catch,finally,throw,throws)				  
+	1,2,3,4,5,6....50,51,...100
+	hyd ---------knl(accident)-----------> bnglr
+Automatic Memory Management:
+
+  fb --> programmer --> memory[give,delete]
+     --> x   -> JVM(GIVE,DELETE)
+	 
+Platorform Independent Programming language:
+--------------------------------------------
+If we develop any app in one machine(os), 
+we can run any other machine(os) available in the market
+
+OOPS:
+----
+		Abstraction
+		Encapsulation
+		Polimorphism
+		Inheritance
+		
+		Abstraction:
+		-----------
+		Hiding the unnecessorry data, Showing the required data 
+		
+		ATM,Car
+		
+		1)Abstract class
+		2)Interfaces
+		
+		
+		Encapsulation:
+		-------------
+		Wrapping of variables and methods in a single unit of the class called as Encapsulation
+		
+		class Calculator
+		{
+		
+		 //variables
+		 +
+		 //methods
+		
+		}
+		
+		
+		Polymorphism:[Poly =Many, Morphism =Forms]
+		-------------
+		If we do one task multiple ways called polimorphism
+		
+		Ex:
+		a+b,a+b+c,a+b+c+d
+		
+		1)Compile Time Polymorphism/Early Binding/Static Binding
+		2)Runtime Polymorphism/Late Binding/Dynamic Binding
+		
+		
+		Inheritance:
+		-----------
+		1)Single Inheritence [1p  --> 1c ]
+		2)Mutli Level Inheritence[Level by level][ggp->gp->1p->1c->gc-ggc]
+		3)Multiple Inheritence[p1,p2,p3,p4... ---> 1c]
+		4)Hierarchel Inheritance[1p ---> 1c,2c,3c...]
+		5)Hybrid Inheritence[Combination of any 2 or more than 2]
+		
+Secured:
+--------
+1)Authentication
+2)Authorization
+
+Authentication:
+--------------
+Who can login to the application 
+
+2)Authorization:
+---------------
+After login to the application, which person can access which functionalites in the application
+
+
+Multithredded programming language.
+-----------------------------------
+1) Single tasking 
+-------------------
+If we do only one task at a time that is called as a single tasking.
+
+1s->explain topic
+1s->typing notes
+1s->share the notes in whatsup
+
+100
+1
+2
+3
+4
+5
+
+
+
+1) Mutli tasking 
+-------------------
+If we do mutliple tasks  at a time that is called as a Mutli tasking.
+
+1s->explain topic,typing notes,share the noted in whatsup
+
+
+
+If we do single tasking our work will be complete late.
+If we do multi tasking our work will be quickly.
+
+
+100 students 
+
+10min -> 1 student 
+10min -->2 student
+.
+.
+.
+.
+10min--> 100
+
+
+
+10min --> 1s,2s,3s,4s...100s
+
+
+PORTABLE(CHANGABLE):
+------------------
+If we develop our application in one OS.
+we can easily change into the another OS.
+
+Robust(Strong):
+---------------
+Exception Handling
+Automatic Memory Management
+
+
+Distributed PL
+--------------
+
+
+class Calculator 
+{
+ void add(){}
+ void sub(){}
+ void mul(){}
+ void div(){}
+ void rem(){}
+
+}
+
+
+Translators:
+-----------
+It will translate the data from one format to the another format.
+
+1)Interpreter[It will translate the data line-by-line]
+2)Compilor[It will translate the data all the lines at time]
+3)Assembler
+
+Interpreter:
+-----------
+It will translate the code line by line.
+If we translate the data line by line, It will take lot of time for the translation.
+class Calculator   --> 1 line
+{                  --> 2 line
+ void add(){}  		--> 3 line
+ void sub(){}		--> 4 line
+ void mul(){}		--> 5 line
+ void div(){}		--> 6 line
+ void rem(){}		--> 7 line
+}--> 2 line
+2)Compilor:
+-----------
+It will translate the entire file data in single shot.
+
+Calculator 
+{
+ void add(){}
+ void sub(){}
+ void mul(){}
+ void div(){}
+ void rem(){}
+
+}
+
+EDITIONS:
+---------
+JSE
+J2EE
+J2ME
+
+Java software installation process:
+----------------------------------
+JDK : Java development Kit
+------------------------
+It is available physically
+JRE : JAVA RUNTIME ENVIRONMENT
+JVM : JAVA VIRTUAL MACHINE
+
+JDK:Java development Kit
+------------------------
+It is available physically.
+Inside the JDK, We are having JRE+DEVELOPMENT TOOLS + LIBRARIES
+
+JRE:
+---
+It will provide the environment for the execution of the programs.
+It is available physically.
+Inside the jre JVM available.
+
+
+JVM:
+----
+It is available inside the JRE.
+When ever running/executing the java program, 
+It will take the byte code and It will validate the bytecode.
+If the byte code is correct format than only convert into the 
+machine understandable format.
+It is available virtually.
+
+ENVIRONMNET VARIABLES:
+----------------------
+By using environmnets varibale we can tell to the system.
+Where the java s/w is available
+
+
+Java Programming Structure:
+---------------------------
+Packages [0 to 1][it should be atleas 1time]
+
+Import statement[0,1,2,3,4,5..... ntimes]
+
+Class/Interfaces/abstract/Enum[1,2,3...]
+
+Variables[0,1,2,3... to n]
+
+Methods[0,1,2,3... to n]
+
+
+
+WORKSPACE:
+---------
+JAVA_PROGRAMS_IDES(folder)
+		  ->No01Project
+					package1
+						AbstractClass01.java
+						AbstractClass02.java
+						AbstractClass03.java
+						AbstractClass04.java
+						Class01.java
+						Class02.java
+						Class03.java
+						Class04.java
+						Enum01.java
+						Enum02.java
+						Enum03.java
+						Enum04.java
+						Interface01.java
+						Interface02.java
+						Interface03.java
+						Interface04.java
+					package2
+						AbstractClass01.java
+						AbstractClass02.java
+						AbstractClass03.java
+						AbstractClass04.java
+						Class01.java
+						Class02.java
+						Class03.java
+						Class04.java
+						Enum01.java
+						Enum02.java
+						Enum03.java
+						Enum04.java
+						Interface01.java
+						Interface02.java
+						Interface03.java
+						Interface04.java
+					package3
+						AbstractClass01.java
+						AbstractClass02.java
+						AbstractClass03.java
+						AbstractClass04.java
+						Class01.java
+						Class02.java
+						Class03.java
+						Class04.java
+						Enum01.java
+						Enum02.java
+						Enum03.java
+						Enum04.java
+						Interface01.java
+						Interface02.java
+						Interface03.java
+						Interface04.java
+					package4
+						AbstractClass01.java
+						AbstractClass02.java
+						AbstractClass03.java
+						AbstractClass04.java
+						Class01.java
+						Class02.java
+						Class03.java
+						Class04.java
+						Enum01.java
+						Enum02.java
+						Enum03.java
+						Enum04.java
+						Interface01.java
+						Interface02.java
+						Interface03.java
+						Interface04.java
+					..
+					package-n
+		  ->No02Project
+					package1
+					package2
+					package3
+					package4
+					..
+					package-n
+		  ->No03Project
+					package1
+					package2
+					package3
+					package4
+					..
+					package-n
+		  ->No04Project
+					package1
+					package2
+					package3
+					package4
+					..
+					package-n
+
+
+Variables: number,words,boolean,character,decimal
+-----------
+Variables are used to store the data/values.
+
+
+number = 10;
+name ="kiran";
+isPass = true;
+grade ='A'
+percent = 90.50;
+
+
+number---> integers,
+words -->  String,
+boolean -->boolean(true or false) ,
+character-> character 
+decimal/floating point --> float,double
+
+
+Data Types:
+-----------
+int number = 10;
+String name ="kiran";
+boolean isPass = true;
+char grade ='A'
+double percent = 90.50;
+float percent = 10.50f;
+
+Types of datatypes:
+--------------------
+1)Primitive DataType[numeric,Non-Numeric]
+2)Non-Primitive DataType(Reference DataType,Object Type)
+
+1)Primitive DataType:
+--------------------
+1)Numeric 
+2)Non-Numeric
+
+1)Numeric :
+-----------
+		Integer Type:
+		-------------           datatype    size        default values
+								byte   ->  1 byte    -> 	0
+								short  ->  2 bytes   -> 	0 
+								int    ->  4 bytes   -> 	0 
+								long   ->  8 bytes   -> 	0 
+		Floating point/Decimal:
+		-----------------------	
+								float   -> 4 bytes	 -> 	0.0
+								double  -> 8 bytes   -> 	0.0
+								
+2)Non-Numeric:
+--------------
+							1)boolean	--> 1bit		->    false
+							2)char      --> 2bytes		->    empty or nothing
+  
+  
+  1byte --> 8bits
+ 
+
+2)Non-Primitive DataType(Reference DataType,Object Type):
+--------------------------------------------------------
+Array
+String 
+ArrayList
+LinkedList
+Vector
+Stack
+....
+
+Demo
+Employee
+
+int a1;
+int a 2=10;
+
+  
+  
+
+Naming Conventions or Identifiers(Components):
+----------------------------------
+Variables
+Methods
+Classes 
+Interfaces 
+Constants...
+package
+
+
+Common Naming Conventions or common rules for all the components:
+------------------------------------------------------------------
+->[a-z]
+->[A-Z]
+->[0-9]-> not able to start with the number]
+->[!,@,#,$,%,^,&,*,(,),_]  --> _,$(WE CAN USE ONLY UNDERSCORE & DOLLOR)
+->For all the above components not able to use the spaces--> int number One=10; (X)
+->for all the above components not able to use the keywords 50+ keywords int switch=70; (wrong) switch is a keyword
+
+
+Variables & Methods:
+---------------------
+Camel case 
+employeeManagementServiceOperation
+
+
+Classes/Intefaces/Abstract Classes/ENUM
+----------------------------------
+SecurityConfig
+JwtAuthenticationFilter
+InstituteManagementProjectApplication
+
+
+Constants:
+----------
+All the character should be uppercase
+If we are having mutliple words, We need to seperate with underscore symbol
+
+double PI_VALUE=3.14;
+UPPER_LIMIT
+
+package:
+-------
+always all the characters or words these should be in lowercase
+in.
+
+OPERATORS:
+----------
+OPERATOR:
+---------
+Operators are the symbols.
+which is used to perform the operations on the Operands.
+
+a+b
+
++ --> operator
+a,b --> Operands
+
+
+Types of operators:
+---------------------
+1)Arithematic Operators[+,-,*,/,%]
+2)Logical Operator[AND(&&),OR(||),NOT (!)
+3)Relational Operators or Comparisonal Operators(<,<=,>,>=,==,!=)
+4)Ternery Operator(cond?f:s)
+5)Unery Operator(increment(pre-incre,Post-Incre),decrement(Pre-Decre,Post-Decre) 
+6)Assigment Operators(=,+=,-=,*=,/=,%=)
+7)Bitwise and Shift Operators(&,|,~,xor  xx'+yy')
+8)instanceof Operator
+
+
+1)Arithematic Operators
+----------------------------------
+ 1)Addition 		--> +
+ 2)Substraction 	--> -
+ 3)Multiplication --> *
+ 4)Division 		--> /
+ 5)Remainder      --> %
+ 
+ 
+2)Logical Operator:
+-----------------
+ 1)AND 			-->    &&  --> If all the condtions are true than only result will be true
+ 2)OR           -->    ||  --> Atleast one condition should be true than only the result will be true
+ 3)NOT          -->    !   --> Opposite operator
+ 
+ 
+Relational Operators or Comparisonal Operators
+-----------------------------------------------
+
+<    -> Less than
+>	 -> Greater Than
+<=   -> Less than or equal
+>=   -> greater than or equal
+==   -> equal
+!=   -> not equal
+
+Ternery Operator or conditional operator:
+-----------------------------------------
+
+(contion)?first_result:second_result
+
+Unery Operator :
+-----------------
+         pre-> first --> same line(1)
+		 post->last  --> next line (1)
+		1)Increment Operator
+				1)Pre-Increment(++a)
+				2)Post-Increment(a++)
+				NOTE:
+				++a --> increasing by 1 in same line
+				a++ --> increasing by 1 in next line
+		2)Decrement Operator
+				1)Pre-Decrement(--a)
+				2)Post-Decrement(a--)
+				NOTE:
+				--a --> decreasing by 1 in same line
+				a-- --> decreasing by 1 in next line
+				
+
+
+Assigment Operators:
+---------------------
+int a = 10;
+   =
+  +=
+  -=
+  *=
+  /=
+  %=
+  
+
+Bitwise and Shift Operators
+----------------------------
+1) Bitwise And( &)
+2) Bitwise Or( |)
+3) Bitwise Not(~) -->  n=−(n+1)​
+2) Bitwise Or( XOR)
+
+
+1) Bitwise And( &):
+--------------------
+int a = 10;
+int b=4;
+
+System.out.println(a & b) //0
+
+
+
+same --> 0
+different --> 1
+
+
+1) Bitwise or( 14):
+--------------------
+int a = 10;
+int b=4;
+
+System.out.println(a | b) //14
+same --> 0
+different --> 1
+
+
+xor:
+---------------	8		4		2		1
+int a=10;	--> 1 		0		1		0
+int b=4;    --> 0 		1		0		0
+				1		1	  	1		0
+
+-------------------------------------------------
+a    b    a'    b'    a'.b    b'.a     a'.b+b'.a
+-------------------------------------------------
+1   0     0     1      0     	1       1
+0   1     1     0      1		0       1
+1   0     0     1      0		1       1
+0   0     1     1      0		0       0
+
+
+
+
+
+| X | Y | X' | Y' | X'Y | XY' | X'Y + XY' (XOR) |
+| - | - | -- | -- | --- | --- | --------------- |
+| 0 | 0 | 1  | 1  | 0   | 0   | **0**           |
+| 0 | 1 | 1  | 0  | 1   | 0   | **1**           |
+| 1 | 0 | 0  | 1  | 0   | 1   | **1**           |
+| 1 | 1 | 0  | 0  | 0   | 0   | **0**           |
+
+
+
+
+
+Bitwise Not:
+-----------
+~n = -(n + 1)
+
+| Number | Calculation | Result |
+| ------ | ----------- | ------ |
+| `~0`   | `-(0 + 1)`  | `-1`   |
+| `~1`   | `-(1 + 1)`  | `-2`   |
+| `~5`   | `-(5 + 1)`  | `-6`   |
+| `~10`  | `-(10 + 1)` | `-11`  |
+| `~15`  | `-(15 + 1)` | `-16`  |
+| `~20`  | `-(20 + 1)` | `-21`  |
+
+
+Example:
+-------
+int a = 5;
+System.out.println("a = " + a);
+System.out.println("~a = " + (~a));
+
+
+
+instanceof Operator:
+
+101%50 -->  1
+15%20  ->  15
+19%20  ->  19
+12%20  ->  12
+6%20  ->  6
+22%21  -->  1
+16%6   ->4 
+
+
+2024
+2
+
+2024
+4
+
+2024
+8
+
+
+20095842024
+16
+
+Conditional Statements:
+------------------------
+1)if conditional statement
+2)if-else conditional statement
+3)if-else if ladder
+4)nested if conditional statement
+          if(condition)
+		  {
+				if(condition)
+				{
+				}
+		  }
+
+		   
+5)Switch
+
+ 1,
+ 2,
+ 3,
+ 4,
+ 5
+ 
+ int n=2;
+ switch(n)
+  {
+  case 1: System.out.println("Room No-1: Glow the bulb");
+  case 2: System.out.println("Room No-2: Glow the bulb");
+  case 3: System.out.println("Room No-3: Glow the bulb");
+  case 4: System.out.println("Room No-4: Glow the bulb")
+  case 5: System.out.println("Room No-5: Glow the bulb");
+ 
+  
+  }
+  
+  
+  NOTE:
+  -----
+Java switch supports:
+------------------------
+byte
+short
+char
+int
+String (Java 7+)
+enum
+
+
+////////////////////
+switch(byte
+short
+char
+int
+String (Java 7+)
+enum)
+///////////////////
+
+Java switch does NOT support:
+----------------------------
+
+XXXXXXXXXXXXX
+switch(
+long
+float
+double
+boolean)
+XXXXXXXXXXXX
+
+1)if conditional statement:
+------------------------------
+By using if conditional statement we can check only one condition.
+If the condition is true. We can print some  message
+If the condition is false. not able to print the message
+
+
+Syntax :
+---------
+if(condition)
+{
+//statement
+}
+
+int age = 19;
+
+if(age >= 18)
+{
+ System.out.println("Person is eligible for the voting");
+}
+
+
+2)if-else conditional statement:
+----------------------------------
+By using if conditional statement we can check only one condition.
+If the condition is true. We can print some  message
+If the condition is false. not able to print the message
+
+
+Syntax :
+---------
+if(condition)
+{
+//statement
+}
+else{
+//statement
+}
+
+		int age = 19;
+
+		if(age >= 18)
+		{
+		 System.out.println("Person is eligible for the voting");	
+		}
+		else
+		{
+			 System.out.println("Person is Not eligible for the voting");	
+		}
+3)if-else if ladder:
+--------------------
+By using if-else if ladder conditional statement we can check more than one conditions.
+If the condition is true. We can print some  message
+If the condition is false,It will check another condition.
+
+
+Syntax:
+-------
+
+if(Condition1)
+{
+
+
+}
+else if(contion2)
+{
+
+}
+else if(contion3)
+{
+
+}
+.
+.
+.
+else if(contionN)
+{
+
+}
+
+90 - TO - 100 --> A-GRADE
+75- TO - 89  --> B-GRADE
+50-  TO - 74 --> C-GRADE
+35   TO    49 --> D-GRADE 
+ < 35         --> Fail Betterluch next time
+
+
+
+
+
+4)nested if conditional statement
+-----------------------------------
+One condition is present,Inside the other condition
+
+
+syntax:
+-------
+      if(condition{
+	  
+         if(condition)
+		 {
+		 
+		 }
+    }
+  
+  
+  
+  
+ Loops:
+ ------
+ 
+ 
+ 
+ NOTE:
+ -----
+ START
+ END
+ STEP
+ Increasing(1,2,3,4,5...) --> ++ --> < or <=
+ Decreasing (5,4,3,2,1) --> -- --> > or >=
+ 
+ Loops:
+ Loop is block of code.
+ It is used to iterate/Repeat the data no of times.
+ 
+ Types Of Loops:
+ --------------
+ for loop
+ while loop 
+ do-while loop
+ for-each loop
+ 
+for loop:
+---------
+It is block of code. It is used to iterate/Repeate the data untill the conditoin fail.
+ 
+When to use:
+-----------
+If we know how many times loop will be repeate.
+Than we can use the for loop
+
+syntax:
+-------
+for(Initiolization;Condition;Increment/Decrement)
+{
+//Statements or messages
+}
+
+
+1,2,3,4,5,6,7,8,9,10
+10,9,8,7,6,5,4,3,2,1
+WAJP Print the even numbers from 1 to 100
+WAJP Print the even numbers from 100 to 1
+WAJP print the odd numbers from 1 to 100
+WAJP print the odd numbers from 100 to 1
+
+
+
+
+While Loop:
+----------
+It is block of code. 
+It is used to iterate/Repeate the data untill the conditoin fail.
+
+When to use:
+-----------
+If we Don't know how many times loop will be repeate.
+Than we can use the while loop
+
+Syntax:
+--------
+while(condition)
+{
+//statement
+ increment/Decrement;
+}
+
+1,2,3,4,5,6,7,8,9,10
+10,9,8,7,6,5,4,3,2,1
+WAJP Print the even numbers from 1 to 100
+WAJP Print the even numbers from 100 to 1
+WAJP print the odd numbers from 1 to 100
+WAJP print the odd numbers from 100 to 1
+
+
+do-While Loop:
+----------
+It is block of code. 
+It is used to iterate/Repeate the data untill the conditoin fail.
+
+When to use:
+-----------
+If we Don't know how many times loop will be repeate.
+Than we can use the do-while loop
+
+Syntax:
+--------
+do
+{
+ increment/Decrement;
+}
+while(condition);
+
+Difference between while & do-while
+-----------------------------------
+While : If the condtion is true, than only enter inside the while loop
+        If the condtion is false, It will not able to enter inside the while loop
+	
+while(condition)
+{
+ increment/Decrement;
+}	
+
+
+Do-while: If the condition is true or false. 
+		  It will enter atlease once.
+		  
+		  
+do
+{
+//statements
+ increment/Decrement;
+}
+while(condition);
+
+
+===========================
+JAVA LOOPING STATEMENTS ASSIGNMENT
+===========================
+
+1. Print numbers from 1 to 100.
+
+1,2,3,4,5.... 100
+
+2. Print numbers from 100 to 1.
+
+100,99,98,97,96... 1
+
+3. Print all even numbers between 1 and 100.
+
+2,4,6,8....100
+
+4. Print all odd numbers between 1 and 100.
+
+1,3,5,7,9,11,.....99
+
+5. Find the sum of the first N natural numbers
+
+sum of N-Natural numbers = n(n+1)/2
+
+6. Print the multiplication table of a given number.
+
+  5
+  5 X 1  =5
+  5 X 2  =10
+  5 X 3  =15
+  5 X 4  =20
+  5 X 5  =25
+  5 X 6  =30
+  5 X 7  =35
+  5 X 8  =40
+  5 X 9  =45
+  5 X 10  =50
+
+
+7. Find the factorial of a given number.
+    fact =fact * i;
+
+8. Reverse a given number.
+   int a = 123456;
+   
+   output:
+   654321
+	
+
+9. Count the number of digits in a given number.
+
+int count =0
+int a = 123456;
+count++;  6
+
+
+10. Find the sum of the digits of a given number.
+int sum =0
+int a = 123456;
+num > 0
+rem = num/10 --> 6,5,4,3,2,1
+sum = sum + rem  //0+6=6,6+5=11,11+4=15, 15+3=18,18+2=20,20+1=21
+num=num%10  //12345,1234,123,12,1,0
+
+
+11. Check whether a number is a Palindrome.
+
+12. Check whether a number is an Armstrong number.
+
+13. Check whether a number is a Prime number.
+    if any number is divisable by 1 and itself
+	2  -> 2/1, 2/2  --> prime
+	3  -> 3/1, 3/3  --> prime 
+	4  -> 4/1,4/2,4/4 -->Not a prime
+	5  -> 5/1,5/5   --> prime
+
+14. Print all Prime numbers between 1 and N.
+
+15. Generate the Fibonacci series up to N terms.
+
+    0,1
+	
+
+16. Find the Greatest Common Divisor (GCD) of two numbers.
+
+17. Find the Least Common Multiple (LCM) of two numbers.
+
+18. Print the following star pattern:
+*
+**
+*
+**
+***
+
+19. Print the following number pattern:
+1
+12
+123
+1234
+12345
+
+20. Develop a Guess the Number game using a do-while loop.
+   - Generate a random number between 1 and 100.
+   - Ask the user to guess the number.
+   - Display "Too High", "Too Low", or "Correct!".
+   - Continue until the correct number is guessed.
+
+
+  
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+		
+		
+		
+		
+		
+
+			  
+			  
+			  
+	
+
+
+
+
+Text Editors:
+IDE:
+		ECLIPSE
+		STS
+		INTELLIJ 
+		VS CODE
+		ANTIGRAVITY
+		
+		GITHUB COPILOT
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		Session will be start at 9.05AM
+
+

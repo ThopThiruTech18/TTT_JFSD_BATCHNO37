@@ -1,0 +1,12 @@
+package package02;
+
+//Reverse String
+public class Practice5 {
+
+	public static void main(String[] args) {
+		String str = "madam";
+
+		
+	}
+
+}

@@ -1,0 +1,20 @@
+package in.ttt.loops;
+
+public class Example01 {
+	
+	public static void main(String[] args) {
+		
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		System.out.println("Welcome to india");
+		
+	}
+
+}

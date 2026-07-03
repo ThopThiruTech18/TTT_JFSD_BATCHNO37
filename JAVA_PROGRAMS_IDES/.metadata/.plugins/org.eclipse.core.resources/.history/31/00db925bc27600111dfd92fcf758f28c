@@ -1,0 +1,30 @@
+package in.ttt.loops.assessment;
+
+public class Example03 {
+//	3. Print all even numbers between 1 and 100.->>
+
+	public static void main(String[] args) {
+
+		int start = 1;
+		int end = 100;
+
+		for (int i = start; i <= end; i++) {
+
+			if (i % 2 == 0) {
+				System.out.println(i);
+			}
+
+		}
+		
+		
+		while(start <= end)
+		{
+			System.out.println(start);
+			
+			
+			start++;
+		}
+
+	}
+
+}

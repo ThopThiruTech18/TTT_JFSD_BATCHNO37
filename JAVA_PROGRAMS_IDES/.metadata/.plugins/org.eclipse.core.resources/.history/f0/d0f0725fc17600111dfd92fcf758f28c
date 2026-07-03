@@ -1,0 +1,32 @@
+package in.ttt.loops.assessment;
+
+public class Example02 {
+//	2. Print numbers from 100 to 1.
+	
+	public static void main(String[] args) {
+		
+		int start = 10;
+		int end = 1;
+
+		for(int i=start;i>=end;i--)
+		{
+		 System.out.println(i);
+		}
+//
+		while(start >= end)
+		{
+		 System.out.println(start);
+		 start--;
+		 }
+		System.out.println("Do while loop");
+
+		do
+		{
+		 System.out.println(start);
+		 start--;
+		 }
+		 while(start >= end);
+		
+	}
+
+}

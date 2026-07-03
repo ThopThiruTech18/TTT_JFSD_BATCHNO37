@@ -1,0 +1,21 @@
+package package01;
+
+public class No02DataTypes {
+
+	static int a;
+	static String s;
+	static boolean b;
+	static double d;
+	static float f;
+
+	public static void main(String[] args) {
+
+		System.out.println(a);
+		System.out.println(s);
+		System.out.println(b);
+		System.out.println(d);
+		System.out.println(f);
+
+	}
+
+}

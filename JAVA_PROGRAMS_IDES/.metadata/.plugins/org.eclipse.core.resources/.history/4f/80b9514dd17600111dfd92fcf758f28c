@@ -1,0 +1,15 @@
+package in.ttt.loops.assessment;
+
+import java.util.Scanner;
+
+public class Example14 {
+//	11. Check whether a number is a Palindrome.
+	public static void main(String[] args) {
+
+	
+
+		
+
+	}
+
+}

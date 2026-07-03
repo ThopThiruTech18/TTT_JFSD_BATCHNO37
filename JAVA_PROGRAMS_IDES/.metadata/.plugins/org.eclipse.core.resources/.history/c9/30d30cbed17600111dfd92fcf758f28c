@@ -1,0 +1,36 @@
+package in.ttt.loops.assessment;
+
+import java.util.Scanner;
+
+//12. Check whether a number is an Armstrong number.
+//
+//3 -> 3 pow1
+//12 -> 1 power 2 + 2 power 2
+//123 -> 1 power 3 + 2 power 3 +   3 power 3
+public class Example14 {
+	public static void main(String[] args) {
+		
+		
+		Scanner sc = new Scanner(System.in);
+
+		System.out.println("Enter the input :");
+
+		int n = sc.nextInt();
+		int sum =0;
+		
+		//153
+		
+		while(n > 0)
+		{
+			int rem = n % 10;
+			sum =
+			
+		}
+
+	
+
+		
+
+	}
+
+}

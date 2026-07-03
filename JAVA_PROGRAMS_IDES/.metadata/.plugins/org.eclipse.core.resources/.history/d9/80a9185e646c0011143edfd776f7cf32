@@ -1,0 +1,22 @@
+package package01;
+
+public class No03DataTypes {
+
+	 byte b;
+	short s;
+	int i;
+	long l;
+
+	public static void main(String[] args) {
+		
+		System.out.println(b);
+
+		
+		
+		
+		
+		
+
+	}
+
+}

@@ -1,0 +1,13 @@
+package in.thiru.switch1;
+
+import java.util.Scanner;
+
+public class Example03 {
+	
+	public static void main(String[] args) {
+		
+		
+		
+	}
+
+}

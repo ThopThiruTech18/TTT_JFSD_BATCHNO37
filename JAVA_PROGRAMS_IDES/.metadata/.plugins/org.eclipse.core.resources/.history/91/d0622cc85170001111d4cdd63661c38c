@@ -1,0 +1,24 @@
+package in.thiru.switch1;
+
+public class Example01 {
+	
+	public static void main(String[] args) {
+		
+		int weekNo=4;
+		
+		switch(weekNo)
+		{
+		case 1: System.out.println("Monday");
+		case 2:
+		case 3:
+		case 4:
+		case 5:
+		case 6:
+		case 7:
+		default:
+		
+		}
+		
+	}
+
+}

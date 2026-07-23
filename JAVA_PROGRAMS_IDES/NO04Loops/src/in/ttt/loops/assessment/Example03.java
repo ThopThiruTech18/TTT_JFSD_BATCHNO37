@@ -5,17 +5,17 @@ public class Example03 {
 
 	public static void main(String[] args) {
 
-//		int start = 1;
-//		int end = 100;
-//
-//		for (int i = start; i <= end; i++) {
-//
-//			if (i % 2 == 0) {
-//				System.out.println(i);
-//			}
-//
-//		}
-//		
+		int start = 1;
+		int end = 100;
+
+		for (int i = start; i <= end; i++) {
+
+			if (i % 2 == 0) {
+				System.out.println(i);
+			}
+
+		}
+		
 
 //		int start1 = 1;
 //		int end1 = 100;
@@ -28,19 +28,19 @@ public class Example03 {
 //
 //			start1++;
 //		}
-		
-		int start2 = 1;
-		int end2 = 100;
-
-		do {
-
-			if (start2 % 2 == 0) {
-				System.out.println(start2);
-			}
-
-			start2++;
-		}
-		while (start2 <= end2);
+//		
+//		int start2 = 1;
+//		int end2 = 100;
+//
+//		do {
+//
+//			if (start2 % 2 == 0) {
+//				System.out.println(start2);
+//			}
+//
+//			start2++;
+//		}
+//		while (start2 <= end2);
 
 	}
 

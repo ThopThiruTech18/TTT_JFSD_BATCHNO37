@@ -13,14 +13,14 @@ public class Example12 {
 
 		System.out.println("Enter the input :");
 
-		int n = sc.nextInt();
+		int n = sc.nextInt();  //12345
 
-		int sum = 0; // 12345
+		int sum = 0; 			//12345,1234,123,12,1
 
 		while (n > 0) {
-			int rem = n % 10;
-			sum = sum + rem;
-			n = n / 10;
+			int rem = n % 10;  //5,4,3,2
+			sum = sum + rem;//0+5=5(sum) -->5+4(9)=>9+3=12(sum)=>12+2=14(sum)+1=15
+			n = n / 10;//1234,123,12,1,0
 		}
 
 		System.out.println(sum);

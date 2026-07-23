@@ -5,7 +5,7 @@ public class Example02 {
 	
 	public static void main(String[] args) {
 		
-		int start1 = 10;
+		int start1 = 100;
 		int end1 = 1;
 		System.out.println("for while loop");
 		for(int i=start1;i>=end1;i--)
@@ -15,7 +15,7 @@ public class Example02 {
 //
 		System.out.println(" while loop");
 		
-		int start2 = 10;
+		int start2 = 100;
 		int end2 = 1;
 		while(start2 >= end2)
 		{

@@ -22,7 +22,7 @@ public class Example11 {
 		while(n > 0)     
 		{
 			  int rem=n%10;  
-			   count++;
+			   count++; //4
 			  n=n/10;
 		} 
 		

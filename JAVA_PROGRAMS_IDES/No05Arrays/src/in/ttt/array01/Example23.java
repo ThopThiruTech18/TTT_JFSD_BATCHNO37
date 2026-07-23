@@ -3,26 +3,34 @@ package in.ttt.array01;
 public class Example23 {
 
 	public static void main(String[] args) {
-		
-		//1 to 5
 
-		int[] array1 = { 1, 2, 4,5};
-		
-		int sum2=0;  //12
-		for (int i = 0; i < array1.length; i++) {
-			sum2=sum2+array1[i];
+		// 1 to 5
+//		0, 1, 0, 2, 4, 5, 0, 10, 33
+
+		// 1,2,4,5,10,33,0,0,0
+		// 0,1,2,3,4,5,6,7,8
+
+		int[] array = { 0, 1, 0, 2, 4, 5, 0, 10, 33 };
+		int[] newArray = new int[array.length];
+
+		int index = 0;
+
+		for (int i : array) {
+
+			if (i != 0) {
+				newArray[index++] = i;
+			}
+
 		}
-		
-		
-		int sum1=0;
-		for (int i = 1; i <=5; i++) {//1+2+3+4+5=15
-			sum1=sum1+i;
+
+		for (int i : array) {
+
+			if (i == 0) {
+				newArray[index++] = i;
+			}
+
 		}
-		
-		System.out.println(sum1-sum2);
-		
-		
-		
+
 	}
 
 }

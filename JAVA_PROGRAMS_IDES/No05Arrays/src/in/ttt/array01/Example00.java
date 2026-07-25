@@ -9,12 +9,13 @@ public class Example00 {
 //boolean--> false
 //float/double --> 0.0
 //String --> null
-		int[] array7=new int[4];
-		char[] array8=new char[6];
-		boolean[] array9=new boolean[5];
-		float[] array10=new float[2];
-		String[] array11=new String[7];
-		double[] array12=new double[2];
+		int[] array=new int[] {10,20,30,80,70};
+		System.out.println(array[0]);
+		System.out.println(array[1]);
+		System.out.println(array[2]);
+		System.out.println(array[3]);
+		System.out.println(array[4]);
+
 		
 		
 		

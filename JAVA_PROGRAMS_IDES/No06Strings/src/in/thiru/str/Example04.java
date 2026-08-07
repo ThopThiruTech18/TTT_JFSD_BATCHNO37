@@ -20,8 +20,8 @@ public class Example04 {
 		String name2="AMEERPET";
 		
 		
-		System.out.println(name1.equals(name2));
-		System.out.println(name1.equalsIgnoreCase(name2));
+		System.out.println(name1.equals(name2));//false
+		System.out.println(name1.equalsIgnoreCase(name2));//true
 		
 		
 		

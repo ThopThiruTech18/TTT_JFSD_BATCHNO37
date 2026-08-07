@@ -22,6 +22,7 @@ public class Example03 {
 		System.out.println(name.charAt(4));
 		System.out.println(name.charAt(5));
 		System.out.println(name.charAt(6));
+		System.out.println(name.charAt(7));
 		System.out.println("------------------------");
 		char[] x = name.toCharArray();
 		

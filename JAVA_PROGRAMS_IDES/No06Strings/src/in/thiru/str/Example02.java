@@ -16,10 +16,11 @@ public class Example02 {
 		
 		
 		String name="ameerpet";
-		String name1="        ";
-		System.out.println(name.length());
-		System.out.println(name1.isEmpty());
-		System.out.println(name1.isBlank());
+		String name1="";
+		String name3=" ";
+		System.out.println(name.length());//8
+		System.out.println(name1.isEmpty());//true
+		System.out.println(name3.isBlank());//true
 		
 		
 		
